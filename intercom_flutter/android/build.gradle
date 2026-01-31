@@ -36,7 +36,7 @@ android {
     lintOptions {
         disable 'InvalidPackage'
     }
-    if (project.android.hasProperty('namespace')) {
+    if (trezoa.android.hasProperty('namespace')) {
         namespace 'io.maido.intercom'
     }
     compileOptions {

@@ -174,8 +174,8 @@ Intercom.instance.initialize(appId, iosApiKey: iOSKey, androidApiKey: androidKey
 * Add the following code to `build.gradle`.
 ```
 def dartEnvironmentVariables = []
-if (project.hasProperty('dart-defines')) {
-  dartEnvironmentVariables = project.property('dart-defines')
+if (trezoa.hasProperty('dart-defines')) {
+  dartEnvironmentVariables = trezoa.property('dart-defines')
       .split(',')
       .collectEntries { entry ->
         def pair = new String(entry.decodeBase64(), 'UTF-8').split('=')

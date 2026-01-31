@@ -456,7 +456,7 @@ dependencies:
 * Implement sendTokenToIntercom method on iOS side to support push notifications
 
 ## 2.2.0+1
-* Fix project dependencies
+* Fix trezoa dependencies
 
 ## 2.2.0
 * Added unread messages count listener
@@ -479,7 +479,7 @@ dependencies:
 * Fix iOS build error
 
 ## 2.0.5+1
-* Fix example project dependencies
+* Fix example trezoa dependencies
 
 ## 2.0.5
 * Add displayMessageComposer (thanks @knaeckeKami)
@@ -541,7 +541,7 @@ dependencies:
 
 ## 1.0.3
 
-* Updated iOS project to Swift 4.2
+* Updated iOS trezoa to Swift 4.2
 
 ## 1.0.2
 
@@ -562,7 +562,7 @@ dependencies:
 
 ## 0.0.3
 
-* Added example project
+* Added example trezoa
 * Formatted code
 * Added test
 
